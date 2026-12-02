@@ -6,7 +6,7 @@ const siteMetadata = {
   description: '명훈의 세상',
   language: 'ko-KR',
   theme: 'system', // system, dark or light
-  siteUrl: 'https://huniwiki.vercel.app',
+  siteUrl: 'https://azderica.github.io/HuniBlog',
   siteRepo: 'https://github.com/Azderica/HuniBlog.git',
   siteLogo: '/static/images/logo.png',
   socialBanner: '/static/images/twitter-card.png',
